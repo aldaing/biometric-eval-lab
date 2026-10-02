@@ -1,0 +1,26 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit
+.streamlit/
+
+# Base de datos local
+data/db/*.db
+
+# Imágenes y sets de datos experimentales (no subir fotos personales al repositorio)
+data/faces/*
+!data/faces/.gitkeep
+*.jpg
+*.jpeg
+*.png
+
+# DeepFace (evitar conflictos si se configura localmente)
+.deepface/

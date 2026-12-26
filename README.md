@@ -1,6 +1,6 @@
 # Laboratorio de Análisis Biométrico (Verificación Facial 1:N)
 
-Proyecto académico desarrollado para la Maestría en Ciberseguridad. Esta herramienta proporciona un entorno de laboratorio para evaluar sistemas de verificación biométrica, medir tasas de error (FAR/FRR) y analizar ataques de suplantación (spoofing).
+Proyecto académico desarrollado para laMaestría en Ciberseguridad - 2026 PER 15358 7+1 UNIR. Esta herramienta proporciona un entorno de laboratorio para evaluar sistemas de verificación biométrica, medir tasas de error (FAR/FRR) y analizar ataques de suplantación (spoofing).
 
 ## 🧠 Cómo funciona el Algoritmo
 
